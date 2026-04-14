@@ -1,0 +1,23 @@
+{
+  "company": "TechNova Solutions",
+  "year": 2026,
+  "currency": "USD",
+  "fixedExpenses": 50000,
+  "sellingPrice": 150,
+  "variableCost": 85,
+  "totalInvestment": 500000,
+  "monthly": [
+    { "month": "Ene", "revenue": 120000, "costs": 72000, "expenses": 18000 },
+    { "month": "Feb", "revenue": 115000, "costs": 69000, "expenses": 17500 },
+    { "month": "Mar", "revenue": 135000, "costs": 78000, "expenses": 19000 },
+    { "month": "Abr", "revenue": 128000, "costs": 74000, "expenses": 18500 },
+    { "month": "May", "revenue": 142000, "costs": 82000, "expenses": 20000 },
+    { "month": "Jun", "revenue": 138000, "costs": 80000, "expenses": 19500 },
+    { "month": "Jul", "revenue": 155000, "costs": 88000, "expenses": 21000 },
+    { "month": "Ago", "revenue": 148000, "costs": 85000, "expenses": 20500 },
+    { "month": "Sep", "revenue": 132000, "costs": 99000, "expenses": 22000 },
+    { "month": "Oct", "revenue": 160000, "costs": 90000, "expenses": 21500 },
+    { "month": "Nov", "revenue": 170000, "costs": 95000, "expenses": 23000 },
+    { "month": "Dic", "revenue": 185000, "costs": 100000, "expenses": 25000 }
+  ]
+}
